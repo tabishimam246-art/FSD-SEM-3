@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <link href = "bootstrap.min.css" rel = "stylesheet" type="text/css"/>
+</head>
+<body style = "background-color: rgb(176, 190, 196);">
+    <h1> Task - 1 </h1>
+    <div class = "flex-row d-flex" style = "height: 200px;">
+        <table class = "table table-striped caption-top m-3" style = "width: 300px">
+            <caption style = "font-weight: bold; color: black"> 1. Striped Table </caption>
+            <tr>
+                <th> Item </th>
+                <th> Qty </th>
+            </tr>
+            <tr>
+                <td> Pen </td>
+                <td> 10 </td>
+            </tr>
+            <tr>
+                <td> Book </td>
+                <td> 5 </td>
+            </tr>
+        </table>
+        <table class = "table table-dark caption-top m-3" style = "width: 300px">
+            <caption style = "font-weight: bold; color: black"> 2. Dark Table </caption>
+            <tr>
+                <th> City </th>
+                <th> Temp </th>
+            </tr>
+            <tr>
+                <td> Ahmedabad </td>
+                <td> 34°C </td>
+            </tr>
+            <tr>
+                <td> Surat </td>
+                <td> 31°C </td>
+            </tr>
+        </table>
+        <table class = "table table-bordered caption-top m-3" style = "width: 300px">
+            <caption style = "font-weight: bold; color: black"> 3. Bordered Table </caption>
+            <tr>
+                <th> Dept </th>
+                <th> Seats </th>
+            </tr>
+            <tr>
+                <td> CE </td>
+                <td> 120 </td>
+            </tr>
+            <tr>
+                <td> IT </td>
+                <td> 60 </td>
+            </tr>
+        </table>
+        <table class = "table table-hover caption-top m-3" style = "width: 300px">
+            <caption style = "font-weight: bold; color: black"> 4. Hover Table </caption>
+            <tr>
+                <th> Lang </th>
+                <th> Year </th>
+            </tr>
+            <tr>
+                <td> JS </td>
+                <td> 1995 </td>
+            </tr>
+            <tr>
+                <td> HTML5 </td>
+                <td> 2014 </td>
+            </tr>
+        </table>
+    </div>
+    <table class = "table table-bordered table-striped table-hover caption-top w-75 mx-auto align-middle shadow-lg">
+        <h4 class = "fw-bold text-primary text-center mt-5"> Advanced HTML Table with thead, tbody & tfoot </h4>
+        <thead class = "table-primary">
+            <tr>
+                <th colspan = "3" class = "text-center"> Purchase Order: 9876 </th>
+                <th class = "text-center"> Invoice – 30th Oct 2022 </th>
+            </tr>
+            <tr class = "table-info">
+                <td colspan = "2">
+                    <p>
+                        <b> Vendor: </b>
+                        <br>ABC XYZ Ltd.
+                        <br>Dummy Street
+                        <br>Building 123
+                        <br>Kolhapur, Maharashtra
+                    </p>
+                </td>
+                <td colspan = "2" class = "position-relative">
+                    <p class = "position-absolute bottom-0">
+                        <b>SHIP TO:</b>
+                        <br>Priyen Patel
+                        <br>Wilson Garden
+                        <br>Maninagar, Gujarat – 380008
+                    </p>
+                </td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class = "table-secondary text-center fw-bold">
+                <th class = "text-center"> Qty. </th>
+                <th class = "text-center"> Item Code </th>
+                <th class = "text-center"> Description </th>
+                <th class = "text-center"> Unit Price </th>
+            </tr>
+            <tr class = "border border-primary border-1">
+                <td>1</td>
+                <td>IABCDE</td>
+                <td>Pencils</td>
+                <td>20.00</td>
+            </tr>
+            <tr class = "border border-primary border-1">
+                <td>1</td>
+                <td>IN877</td>
+                <td>Notebooks</td>
+                <td>100.00</td>
+            </tr>
+            <tr class = "border border-primary border-1">
+                <td>1</td>
+                <td>IP8675</td>
+                <td>Pens</td>
+                <td>70.00</td>
+            </tr>
+        </tbody>
+        <tfoot class = "table-light">
+            <tr class = "table-success fw-bold">
+                <th colspan = "3"> Subtotal </th>
+                <td> 190.00 </td>
+            </tr>
+            <tr class = "table-danger fw-bold">
+                <th colspan = "2">GST</th>
+                <td>5%</td>
+                <td >9.50</td>
+            </tr>
+            <tr class = "table-warning fw-bold">
+                <th colspan = "3">Grand Total</th>
+                <td>199.50</td>
+            </tr>
+        </tfoot>
+    </table>
+    <div class = "container-fluid">
+        <table class = "table table-bordered table-striped-columns table-hover w-75 mx-auto align-center">
+            <h1 class = "text-center mt-5"> Table Example -2 </h1>
+            <thead class = "table-warning fw-bold">
+                <tr rowspan = "2">
+                    <td rowspan = "2">#</td>
+                    <td rowspan = "2">Name</td>
+                    <td colspan = "2" class = "text-center"> Details</td>
+                    <td rowspan = "2">Actions</td>
+                </tr>
+                <tr>
+                    <td> Age </td>
+                    <td> Country </td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th>1</th>
+                    <td>ABC</td>
+                    <td>28</td>
+                    <td>USA</td>
+                    <td>
+                        <button class = "btn btn-sm btn-info"> Edit </button>
+                        <button class = "btn btn-sm btn-danger"> Delete </button>
+                    </td>
+                </tr>
+                <tr>
+                    <th>2</th>
+                    <td>PQR</td>
+                    <td>35</td>
+                    <td>Canada</td>
+                    <td>
+                        <button class = "btn btn-sm btn-info"> Edit </button>
+                        <button class = "btn btn-sm btn-danger"> Delete </button>
+                    </td>
+                </tr>
+                <tr>
+                    <th>3</th>
+                    <td>XYZ</td>
+                    <td>42</td>
+                    <td>Australia</td>
+                    <td>
+                        <button class = "btn btn-sm btn-info"> Edit </button>
+                        <button class = "btn btn-sm btn-danger"> Delete </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
